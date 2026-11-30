@@ -1,0 +1,36 @@
+# Style and preset files are never committed: build them locally from your own specs.
+*.costyle
+*.costylepack
+*.xmp
+*.lrtemplate
+*.dng
+*.cube
+*.3dl
+*.icc
+*.icm
+
+# Images and outputs
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+styles/
+fx_out/
+presets/
+probes/
+output/
+
+# Private look specs (only *.example.json is tracked)
+examples/*.json
+!examples/*.example.json
+looks/
+
+# Python
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
+dist/
+build/
+.DS_Store

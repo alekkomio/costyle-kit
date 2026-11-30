@@ -1,0 +1,32 @@
+{
+  "looks": [
+    {
+      "name": "Example Warm Fade",
+      "contrast": -8,
+      "saturation": -12,
+      "color_balance": {
+        "shadows": [0.96, 0.99, 1.04],
+        "highlights": [1.04, 1.01, 0.95]
+      },
+      "curves": {
+        "rgb": [[0, 0.06], [0.5, 0.52], [1, 0.96]]
+      },
+      "grain": {"type": "soft", "amount": 25, "granularity": 35}
+    },
+    {
+      "name": "Example Cool Contrast",
+      "contrast": 15,
+      "clarity": 6,
+      "white_balance": {"kelvin": 5200, "tint": 2},
+      "color_balance": {
+        "master": [0.98, 1.0, 1.03],
+        "shadows": [0.9, 1.0, 1.05]
+      },
+      "levels": {"black": 0.03},
+      "vignette": -0.4,
+      "color_editor": [
+        {"hue": 6, "saturation": -10, "lightness": 0, "rgb": [0, 128, 255]}
+      ]
+    }
+  ]
+}
